@@ -1,6 +1,6 @@
 // Signori della Valleriana: salva il gioco sul telefono per giocare offline.
 // Quando aggiorni il gioco, cambia il numero di versione qui sotto.
-const VERSIONE = 'valleriana-v1';
+const VERSIONE = 'valleriana-v2';
 const FILE = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'maskable-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(FILE)).then(() => self.skipWaiting()));

@@ -1,6 +1,8 @@
 # Signori della Valleriana
 
-Gioco di strategia a turni stagionali ispirato a *Lords of the Realm II*, ambientato nelle dieci castella della Valleriana (Pescia, Toscana) tra Duecento e Trecento.
+Strategico in tempo reale in stile *Age of Empires* / *Cossacks*, ambientato nelle dieci castella della Valleriana (Pescia, Toscana) nel Duecento. Scegli la tua casata, raccogli cibo, legna, pietra e oro, costruisci, arma militi, lancieri, balestrieri e cavalieri e distruggi il castello rivale.
+
+La vecchia versione a turni (stile *Lords of the Realm II*) resta nella cronologia del repository.
 
 **Gioca:** https://alessandrovicini.github.io/valleriana/
 
